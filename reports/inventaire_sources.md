@@ -1,0 +1,14 @@
+# Inventaire des sources officielles (data.gov.ma)
+
+Date de collecte : `2026-12-05T17:34:25Z`
+
+| ID Source | Titre | Producteur | Format | Licence | Fichier local | Fiche officielle |
+|---|---|---|---|---|---|---|
+| `SRC-UNIV-PUB-2025` | Etablissements de l'enseignement supérieur universitaire public ouverts au titre de l'année 2024-2025 | MESRSI | XLSX | Open Data Commons Open Database License (ODbL) | `data/raw/universites_publiques.xlsx` | [Fiche data.gov.ma](https://data.gov.ma/data/fr/dataset/etablissements-de-l-enseignement-superieur-universitaire-public-ouverts) |
+| `SRC-CPGE-PUB-2026` | Liste des établissements publics CPGE | MENPS | XLSX | Open Data Commons Open Database License (ODbL) | `data/raw/cpge_public.xlsx` | [Fiche data.gov.ma](https://data.gov.ma/data/fr/dataset/liste-des-etablissements-publics-cpge-2013-2014) |
+| `SRC-CPGE-PRIV-2026` | Liste des établissements privés CPGE | MENPS | XLSX | Open Data Commons Open Database License (ODbL) | `data/raw/cpge_prive.xlsx` | [Fiche data.gov.ma](https://data.gov.ma/data/fr/dataset/liste-des-etablissements-prive-cpge) |
+| `SRC-BTS-PUB-2026` | Liste des établissements publics BTS | MENPS | XLSX | Open Data Commons Open Database License (ODbL) | `data/raw/bts_public.xlsx` | [Fiche data.gov.ma](https://data.gov.ma/data/fr/dataset/liste-des-etablissements-publics-bts-2013-2014) |
+| `SRC-PRIV-MENPS-2026` | Liste des établissements de l'enseignement privés | MENPS | XLSX | Open Data Commons Open Database License (ODbL) | `data/raw/prive_menps.xlsx` | [Fiche data.gov.ma](https://data.gov.ma/data/fr/dataset/liste-des-etablissements-prives-2023) |
+| `SRC-CADRES-SCI-2014` | Etablissements de formation des cadres-Formation scientifique et technique 2014 | MESRSI | XLS | Open Data Commons Open Database License (ODbL) | `data/raw/formation_cadres_sci.xls` | [Fiche data.gov.ma](https://data.gov.ma/data/fr/dataset/etablissements-de-formation-des-cadres-formation-scientifique-et-technique-2014) |
+| `SRC-CADRES-ECO-2014` | Etablissements de formation des cadres-Formation économique juridique administrative et sociale 2014 | MESRSI | XLS | Open Data Commons Open Database License (ODbL) | `data/raw/formation_cadres_eco.xls` | [Fiche data.gov.ma](https://data.gov.ma/data/fr/dataset/etablissements-de-formation-des-cadres-formation-economique-juridique-administrative-et-sociale-2014) |
+| `SRC-CADRES-PED-2014` | Etablissements de formation des cadres-Formation pédagogique 2014 | MESRSI | XLS | Open Data Commons Open Database License (ODbL) | `data/raw/formation_cadres_ped.xls` | [Fiche data.gov.ma](https://data.gov.ma/data/fr/dataset/etablissements-de-formation-des-cadres-formation-pedagogique-2014) |

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.sqlite
+data/bronze/
+data/silver/
+data/gold/
+data/streaming/checkpoint/
+data/streaming/processed/
+.ipynb_checkpoints/
+.env
+data/spark_tmp/
+data/database/
+data/streaming/
+hs_err_pid*.log

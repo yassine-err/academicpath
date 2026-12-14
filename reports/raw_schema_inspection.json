@@ -1,0 +1,218 @@
+{
+  "bts_public.xlsx": {
+    "sheets": {
+      "Etablissements_Publics_BTS": {
+        "rows": 50,
+        "cols": 7,
+        "columns": [
+          "NOM_ETABL",
+          "NOM_ETABA",
+          "AdresseL",
+          "AdresseA",
+          "LL_COM",
+          "LL_PROV",
+          "LL_REG"
+        ],
+        "nulls": {
+          "NOM_ETABL": 0,
+          "NOM_ETABA": 0,
+          "AdresseL": 0,
+          "AdresseA": 0,
+          "LL_COM": 0,
+          "LL_PROV": 0,
+          "LL_REG": 0
+        },
+        "duplicates": 0
+      }
+    }
+  },
+  "cpge_prive.xlsx": {
+    "sheets": {
+      "Etablissements_Privés_CPGE": {
+        "rows": 35,
+        "cols": 7,
+        "columns": [
+          "NOM_ETABL",
+          "NOM_ETABA",
+          "AdresseL",
+          "AdresseA",
+          "LL_COM",
+          "LL_PROV",
+          "LL_REG"
+        ],
+        "nulls": {
+          "NOM_ETABL": 0,
+          "NOM_ETABA": 0,
+          "AdresseL": 1,
+          "AdresseA": 0,
+          "LL_COM": 0,
+          "LL_PROV": 0,
+          "LL_REG": 0
+        },
+        "duplicates": 0
+      }
+    }
+  },
+  "cpge_public.xlsx": {
+    "sheets": {
+      "Etablissements_Publics_CPGE": {
+        "rows": 32,
+        "cols": 7,
+        "columns": [
+          "NOM_ETABL",
+          "NOM_ETABA",
+          "AdresseL",
+          "AdresseA",
+          "LL_COM",
+          "LL_PROV",
+          "LL_REG"
+        ],
+        "nulls": {
+          "NOM_ETABL": 0,
+          "NOM_ETABA": 0,
+          "AdresseL": 0,
+          "AdresseA": 0,
+          "LL_COM": 0,
+          "LL_PROV": 0,
+          "LL_REG": 0
+        },
+        "duplicates": 0
+      }
+    }
+  },
+  "formation_cadres_eco.xls": {
+    "sheets": {
+      "Econom_Juridique_Admin_Sociale": {
+        "rows": 14,
+        "cols": 6,
+        "columns": [
+          "Ville",
+          "Nom",
+          "Adresse",
+          "Téléphone",
+          "Fax",
+          "Site web"
+        ],
+        "nulls": {
+          "Ville": 0,
+          "Nom": 0,
+          "Adresse": 0,
+          "Téléphone": 0,
+          "Fax": 0,
+          "Site web": 4
+        },
+        "duplicates": 0
+      }
+    }
+  },
+  "formation_cadres_ped.xls": {
+    "sheets": {
+      "FORMATION_PÉDAGOGIQUE": {
+        "rows": 22,
+        "cols": 6,
+        "columns": [
+          "Ville",
+          "Nom",
+          "Adresse",
+          "Téléphone",
+          "Fax",
+          "Site web"
+        ],
+        "nulls": {
+          "Ville": 0,
+          "Nom": 0,
+          "Adresse": 0,
+          "Téléphone": 0,
+          "Fax": 0,
+          "Site web": 22
+        },
+        "duplicates": 0
+      }
+    }
+  },
+  "formation_cadres_sci.xls": {
+    "sheets": {
+      "Scientifique_Technique ": {
+        "rows": 24,
+        "cols": 6,
+        "columns": [
+          "Ville",
+          "Nom",
+          "Adresse",
+          "Téléphone",
+          "Fax",
+          "Site web"
+        ],
+        "nulls": {
+          "Ville": 0,
+          "Nom": 0,
+          "Adresse": 0,
+          "Téléphone": 0,
+          "Fax": 0,
+          "Site web": 3
+        },
+        "duplicates": 0
+      }
+    }
+  },
+  "prive_menps.xlsx": {
+    "sheets": {
+      "Etablissements_Privés": {
+        "rows": 6387,
+        "cols": 7,
+        "columns": [
+          "NOM_ETABL",
+          "NOM_ETABA",
+          "AdresseL",
+          "AdresseA",
+          "LL_COM",
+          "LL_PROV",
+          "LL_REG"
+        ],
+        "nulls": {
+          "NOM_ETABL": 0,
+          "NOM_ETABA": 0,
+          "AdresseL": 157,
+          "AdresseA": 5,
+          "LL_COM": 0,
+          "LL_PROV": 0,
+          "LL_REG": 0
+        },
+        "duplicates": 1
+      }
+    }
+  },
+  "universites_publiques.xlsx": {
+    "sheets": {
+      "Universités Publiques": {
+        "rows": 165,
+        "cols": 10,
+        "columns": [
+          "Université",
+          "Etablissement",
+          "Etablissement (Abr)",
+          "Effectifs des Etudiants\n2023-2024",
+          "المؤسسة",
+          "الجامعة",
+          "Ville",
+          "Adresse",
+          "Téléphone",
+          "Fax"
+        ],
+        "nulls": {
+          "Université": 0,
+          "Etablissement": 0,
+          "Etablissement (Abr)": 0,
+          "Effectifs des Etudiants\n2023-2024": 0,
+          "المؤسسة": 0,
+          "الجامعة": 0,
+          "Ville": 0,
+          "Adresse": 8,
+          "Téléphone": 10,
+          "Fax": 13
+        },
+        "duplicates": 0
+      }
+    }
+  }
+}

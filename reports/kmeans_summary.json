@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-14T12:47:36Z",
+  "best_k": 7,
+  "best_silhouette": 0.2872,
+  "k_evaluations": [
+    {
+      "k": 3,
+      "silhouette": 0.0689,
+      "wssse": 64092.2
+    },
+    {
+      "k": 4,
+      "silhouette": 0.1273,
+      "wssse": 56811.55
+    },
+    {
+      "k": 5,
+      "silhouette": 0.1806,
+      "wssse": 57981.69
+    },
+    {
+      "k": 6,
+      "silhouette": 0.1052,
+      "wssse": 51302.99
+    },
+    {
+      "k": 7,
+      "silhouette": 0.2872,
+      "wssse": 46349.74
+    },
+    {
+      "k": 8,
+      "silhouette": 0.2615,
+      "wssse": 43872.02
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "cluster_label": "Cluster 0 : Informatique, IA & Data (Cycle Ingénieur)",
+      "size": 23,
+      "dominant_domaine": "Informatique, IA & Data",
+      "dominant_type": "Cycle Ingénieur",
+      "dominant_secteur": "public",
+      "niveaux_acces": {
+        "Bac+2": 23
+      }
+    },
+    {
+      "cluster_id": 1,
+      "cluster_label": "Cluster 1 : Économie, Gestion & Commerce (CPGE)",
+      "size": 194,
+      "dominant_domaine": "Économie, Gestion & Commerce",
+      "dominant_type": "CPGE",
+      "dominant_secteur": "public",
+      "niveaux_acces": {
+        "Bac": 174,
+        "Bac+3": 20
+      }
+    },
+    {
+      "cluster_id": 2,
+      "cluster_label": "Cluster 2 : Santé & Médecine (Doctorat Médical)",
+      "size": 13,
+      "dominant_domaine": "Santé & Médecine",
+      "dominant_type": "Doctorat Médical",
+      "dominant_secteur": "public",
+      "niveaux_acces": {
+        "Bac": 13
+      }
+    },
+    {
+      "cluster_id": 3,
+      "cluster_label": "Cluster 3 : Sciences & Ingénierie (CPGE)",
+      "size": 163,
+      "dominant_domaine": "Sciences & Ingénierie",
+      "dominant_type": "CPGE",
+      "dominant_secteur": "public",
+      "niveaux_acces": {
+        "Bac": 163
+      }
+    },
+    {
+      "cluster_id": 4,
+      "cluster_label": "Cluster 4 : Économie, Gestion & Commerce (Formation Spécialisée)",
+      "size": 62,
+      "dominant_domaine": "Économie, Gestion & Commerce",
+      "dominant_type": "Formation Spécialisée",
+      "dominant_secteur": "public",
+      "niveaux_acces": {
+        "Bac": 40,
+        "Bac+2": 22
+      }
+    },
+    {
+      "cluster_id": 5,
+      "cluster_label": "Cluster 5 : Informatique, IA & Data (Cycle Ingénieur)",
+      "size": 73,
+      "dominant_domaine": "Informatique, IA & Data",
+      "dominant_type": "Cycle Ingénieur",
+      "dominant_secteur": "public",
+      "niveaux_acces": {
+        "Bac": 42,
+        "Bac+3": 20,
+        "Bac+2": 11
+      }
+    },
+    {
+      "cluster_id": 6,
+      "cluster_label": "Cluster 6 : Informatique, IA & Data (BTS)",
+      "size": 172,
+      "dominant_domaine": "Informatique, IA & Data",
+      "dominant_type": "BTS",
+      "dominant_secteur": "public",
+      "niveaux_acces": {
+        "Bac": 152,
+        "Bac+2": 20
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-14T12:30:30Z",
+  "bronze_counts": {
+    "prive_menps": 6387,
+    "universites_publiques": 165,
+    "cpge_public": 32,
+    "cpge_prive": 35,
+    "bts_public": 50,
+    "formation_cadres_sci": 24,
+    "formation_cadres_eco": 14,
+    "formation_cadres_ped": 22
+  },
+  "cleaning_actions": [
+    "Suppression du BOM UTF-8 (\\ufeff) et normalisation des espaces dans tous les champs texte",
+    "Conversion des chaînes 'NULL', 'nan', '-' en vraies valeurs SQL NULL (ex: cpge_prive AdresseL='NULL')",
+    "Normalisation des noms de villes (ex: 'FEG Guelmim' -> 'Guelmim', 'Berkene' -> 'Berkane', 'Agadir (Mun.)' -> 'Agadir', arrondissements Casablanca/Rabat/Fès/Marrakech/Tanger -> ville principale, correction ENSA Safi)",
+    "Mapping déterministe vers les 12 régions officielles du Maroc",
+    "Fusion des établissements physiques proposant à la fois CPGE et BTS (7 fusions)",
+    "Déduplication des établissements de formation des cadres 2014 déjà rattachés aux universités 2024-2025 (8 doublons évités)",
+    "Marquage explicite des 3 instituts de recherche scientifique (IS Rabat, IERA Rabat, IUEAEMIA Rabat) via est_institut_recherche=True",
+    "Exclusion auditée de prive_menps (6387 lignes scolaires K-12 dont 1 doublon exact)"
+  ],
+  "prive_menps_audit": {
+    "total_rows": 6387,
+    "exact_duplicates_removed": 2,
+    "rows_matching_higher_ed_keywords": 7,
+    "decision": "Exclu du catalogue enseignement supérieur Gold : fichier MENPS composé majoritairement d'établissements scolaires (primaire/collège/lycée). Les CPGE privées proviennent du fichier dédié cpge_prive.xlsx et le supérieur privé du référentiel vérifié."
+  },
+  "silver_counts": {
+    "etablissement": 339
+  },
+  "silver_nulls": {
+    "ville": 0,
+    "region": 0,
+    "adresse": 13,
+    "telephone": 132,
+    "site_web": 296,
+    "effectifs_2023_2024": 179
+  },
+  "universites_raw_nulls_before": {
+    "Ville": 0,
+    "Adresse": 9,
+    "Téléphone": 10,
+    "Fax": 13
+  }
+}

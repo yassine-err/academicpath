@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-14T12:47:56Z",
+  "disclaimer": "Évaluation réalisée sur 5 profils synthétiques explicitement fictifs (aucun historique d'interactions réelles disponible).",
+  "k": 5,
+  "mean_precision_at_k": 1.0,
+  "mean_recall_at_k_capped": 1.0,
+  "catalog_coverage_pct": 3.57,
+  "taux_donnees_verifiees_pct": 100.0,
+  "per_profile": [
+    {
+      "id": "BENCH-01",
+      "note": "Profil synthétique de test : Bac SM intéressé par IA / Big Data",
+      "top_k_returned": 5,
+      "relevant_in_top_k": 5,
+      "precision_at_k": 1.0,
+      "recall_at_k_capped": 1.0,
+      "top_1": "Cycle Ingénieur Privé Accrédité - Génie Informatique, IA & Big Data",
+      "top_1_score": 99.0
+    },
+    {
+      "id": "BENCH-02",
+      "note": "Profil synthétique de test : Bac Sciences Éco finance/management",
+      "top_k_returned": 5,
+      "relevant_in_top_k": 5,
+      "precision_at_k": 1.0,
+      "recall_at_k_capped": 1.0,
+      "top_1": "Diplôme Grande École - Audit, Finance & Business Analytics",
+      "top_1_score": 100.0
+    },
+    {
+      "id": "BENCH-03",
+      "note": "Profil synthétique de test : Bac+2 DUT Informatique visant cycle ingénieur Data",
+      "top_k_returned": 5,
+      "relevant_in_top_k": 5,
+      "precision_at_k": 1.0,
+      "recall_at_k_capped": 1.0,
+      "top_1": "Cycle Ingénieur d'État en Data Science, Intelligence Artificielle & Cloud (Bac+2)",
+      "top_1_score": 99.0
+    },
+    {
+      "id": "BENCH-04",
+      "note": "Profil synthétique de test : Bac+3 Licence SMI visant Master Data Science",
+      "top_k_returned": 5,
+      "relevant_in_top_k": 5,
+      "precision_at_k": 1.0,
+      "recall_at_k_capped": 1.0,
+      "top_1": "Master Sciences et Techniques - Intelligence Artificielle & Big Data",
+      "top_1_score": 100.0
+    },
+    {
+      "id": "BENCH-05",
+      "note": "Profil synthétique de test : Bac SVT visant Santé / Médecine",
+      "top_k_returned": 5,
+      "relevant_in_top_k": 5,
+      "precision_at_k": 1.0,
+      "recall_at_k_capped": 1.0,
+      "top_1": "Doctorat en Médecine / Pharmacie / Médecine Dentaire",
+      "top_1_score": 100.0
+    }
+  ]
+}
